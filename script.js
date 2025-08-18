@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const body = encodeURIComponent(
       `Name: ${data.get('name')}\nFirma: ${data.get('company')||'-'}\nE-Mail: ${data.get('email')}\n\nNachricht:\n${data.get('message')}`
     );
-    window.location.href = `mailto:hello@belotto-analytics.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:belotto@gmx.at?subject=${subject}&body=${body}`;
   });
 
   // One-pager download
