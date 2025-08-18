@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://belotto-analytics.vercel.app/sitemap.xml
