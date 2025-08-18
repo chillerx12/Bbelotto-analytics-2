@@ -68,7 +68,7 @@ ul{padding-left:18px}
   .footer__grid{grid-template-columns:1fr}
   .legal{justify-content:flex-start;margin-top:8px}
   /* Mobile Optimierungen */
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   /* Hero: statt 2 Spalten → untereinander */
   .hero {
     grid-template-columns: 1fr;
