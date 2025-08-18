@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Belotto Analytics – Power BI & Datenanalyse</title>
   <meta name="description" content="Power BI Dashboards, Datenmodellierung, Automatisierung und Training – professionell und messbar.">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -25,17 +25,15 @@
     "logo": "https://belotto-analytics.vercel.app/assets/favicon.svg",
     "description": "Power BI Beratung, Dashboards, Automatisierung und Schulungen.",
     "areaServed": "EU",
-    "founder": {
-      "@type": "Person",
-      "name": "Riccardo Belotto"
-    }
+    "founder": { "@type": "Person", "name": "Riccardo Belotto" }
   }
   </script>
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header full-height">
     <div class="container nav">
       <a class="brand" href="#"><img src="/assets/logo.svg" alt="Belotto Analytics Logo"><span>Belotto Analytics</span></a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
       <nav>
         <a href="#leistungen">Leistungen</a>
         <a href="#referenzen">Referenzen</a>
@@ -46,20 +44,20 @@
     <div class="container hero">
       <div class="hero__text">
         <h1>Power&nbsp;BI Dashboards, die Entscheidungen beschleunigen.</h1>
-        <p>Ich baue schlanke Modelle, klare KPIs und interaktive Reports – von der Datenquelle bis zum C‑Level‑Dashboard. Fokus: Tempo, Qualität, Ergebnis.</p>
+        <p>Ich baue schlanke Modelle, klare KPIs und interaktive Reports – von der Datenquelle bis zum C-Level-Dashboard. Fokus: Tempo, Qualität, Ergebnis.</p>
         <div class="hero__cta">
           <a class="btn" href="#kontakt">Kostenloses Erstgespräch</a>
           <a class="btn btn--ghost" href="#leistungen">Leistungen ansehen</a>
         </div>
         <ul class="trust">
-          <li>✔ Sternschema & saubere DAX‑Measures</li>
+          <li>✔ Sternschema & saubere DAX-Measures</li>
           <li>✔ Automatisierte Aktualisierung (SharePoint, SQL, Fabric)</li>
-          <li>✔ Performance‑Tuning & Design auf Profi‑Niveau</li>
+          <li>✔ Performance-Tuning & Design auf Profi-Niveau</li>
         </ul>
       </div>
       <div class="hero__card">
         <div class="kpi">
-          <span class="kpi__label">KPI‑Trend</span>
+          <span class="kpi__label">KPI-Trend</span>
           <div id="kpiChart" aria-label="KPI Trend Chart"></div>
           <div class="kpi__row">
             <div><span class="badge">YoY</span><strong id="yoy">+12.4%</strong></div>
@@ -77,10 +75,10 @@
         <div class="grid grid--3">
           <article class="card">
             <h3>Power BI Dashboards</h3>
-            <p>UX‑starke Reports mit KPI‑Tiles, Drillthrough, Tooltips und responsivem Layout. Konsistente Farb‑ & Format‑Templates inklusive.</p>
+            <p>UX-starke Reports mit KPI-Tiles, Drillthrough, Tooltips und responsivem Layout. Konsistente Farb- & Format-Templates inklusive.</p>
             <ul>
-              <li>DAX‑Measures (YoY, Rolling, Abweichungen)</li>
-              <li>Key Influencer & What‑If‑Analysen</li>
+              <li>DAX-Measures (YoY, Rolling, Abweichungen)</li>
+              <li>Key Influencer & What-If-Analysen</li>
               <li>Governance & Berechtigungen</li>
             </ul>
           </article>
@@ -95,25 +93,25 @@
           </article>
           <article class="card">
             <h3>Automatisierung</h3>
-            <p>Power Automate Flows, geplante Refreshes und Benachrichtigungen. PDF‑Exports & Verteiler.</p>
+            <p>Power Automate Flows, geplante Refreshes und Benachrichtigungen. PDF-Exports & Verteiler.</p>
             <ul>
-              <li>ETL‑Pipelines mit Power Query</li>
-              <li>Datei‑Monitoring (Ordner/SharePoint)</li>
+              <li>ETL-Pipelines mit Power Query</li>
+              <li>Datei-Monitoring (Ordner/SharePoint)</li>
               <li>Benutzerdef. Vorlagen & Skripte</li>
             </ul>
           </article>
           <article class="card">
             <h3>Training & Enablement</h3>
-            <p>Hands‑on Sessions für Teams. Best Practices, Guidelines und Review eurer bestehenden Modelle.</p>
+            <p>Hands-on Sessions für Teams. Best Practices, Guidelines und Review eurer bestehenden Modelle.</p>
             <ul>
               <li>Einsteiger bis Fortgeschritten</li>
-              <li>Code‑Reviews & Performance‑Audits</li>
-              <li>Design‑Systeme für Power BI</li>
+              <li>Code-Reviews & Performance-Audits</li>
+              <li>Design-Systeme für Power BI</li>
             </ul>
           </article>
           <article class="card">
             <h3>Beratungspakete</h3>
-            <p>Klare Pakete mit definierten Ergebnissen – vom Quick‑Audit bis zur Monatsbetreuung.</p>
+            <p>Klare Pakete mit definierten Ergebnissen – vom Quick-Audit bis zur Monatsbetreuung.</p>
             <ul>
               <li>Audit (48h)</li>
               <li>Dashboard Sprint (1–2 Wochen)</li>
@@ -124,9 +122,9 @@
             <h3>Custom Lösungen</h3>
             <p>Individuelle Komponenten, KPIs und Schnittstellen – genau passend zu deinem Prozess.</p>
             <ul>
-              <li>Preislisten‑Parser (PDF → Excel)</li>
-              <li>KPI‑Katalog & Definitionshandbuch</li>
-              <li>CI‑konforme Themes</li>
+              <li>Preislisten-Parser (PDF → Excel)</li>
+              <li>KPI-Katalog & Definitionshandbuch</li>
+              <li>CI-konforme Themes</li>
             </ul>
           </article>
         </div>
@@ -139,18 +137,18 @@
         <div class="grid grid--3">
           <div class="case">
             <span class="eyebrow">KPI Overview</span>
-            <h3>Management‑Dashboard</h3>
-            <p>Schnelle KPI‑Übersicht mit Drillthrough auf Projekt‑Ebene, inkl. YoY‑ und Rolling‑Analysen.</p>
+            <h3>Management-Dashboard</h3>
+            <p>Schnelle KPI-Übersicht mit Drillthrough auf Projekt-Ebene, inkl. YoY- und Rolling-Analysen.</p>
           </div>
           <div class="case">
             <span class="eyebrow">Influencer</span>
             <h3>Ursachenanalyse</h3>
-            <p>Key‑Influencer Visual für Profit‑Treiber mit dynamischer Projekt‑Selektion.</p>
+            <p>Key-Influencer Visual für Profit-Treiber mit dynamischer Projekt-Selektion.</p>
           </div>
           <div class="case">
             <span class="eyebrow">Data Pipeline</span>
             <h3>Automatisiertes Refresh</h3>
-            <p>SharePoint‑Ordner als Quelle, harmonisierte Excel‑Layouts, Zero‑Touch‑Updates.</p>
+            <p>SharePoint-Ordner als Quelle, harmonisierte Excel-Layouts, Zero-Touch-Updates.</p>
           </div>
         </div>
       </div>
@@ -162,7 +160,7 @@
           <h2>Über mich</h2>
           <p>Servus, ich bin Riccardo Belotto – Power BI Consultant. Ich kombiniere kaufmännisches Verständnis mit moderner Datenmodellierung und einem klaren Blick für Design. Ziel: Reports, die genutzt werden – nicht nur bestaunt.</p>
           <ul class="bullets">
-            <li>Wirtschaftsinformatik‑Background</li>
+            <li>Wirtschaftsinformatik-Background</li>
             <li>Fokus: Geschwindigkeit & Wiederverwendbarkeit</li>
             <li>Praxisnah, strukturiert, auf Ergebnis ausgerichtet</li>
           </ul>
@@ -172,7 +170,7 @@
         </div>
         <aside class="cta-box">
           <h3>Passt das zu deinem Bedarf?</h3>
-          <p>Schick mir kurz 2–3 Sätze zu deinem Use‑Case. Ich melde mich mit einer konkreten Einschätzung.</p>
+          <p>Schick mir kurz 2–3 Sätze zu deinem Use-Case. Ich melde mich mit einer konkreten Einschätzung.</p>
           <a class="btn btn--full" href="#kontakt">Anfrage senden</a>
         </aside>
       </div>
@@ -186,9 +184,9 @@
             <h3>Audit</h3>
             <p class="price__number">€ 490</p>
             <ul>
-              <li>Modell‑Check & Empfehlungen</li>
-              <li>Performance‑Quick‑Wins</li>
-              <li>45‑min Review‑Call</li>
+              <li>Modell-Check & Empfehlungen</li>
+              <li>Performance-Quick-Wins</li>
+              <li>45-min Review-Call</li>
             </ul>
             <a class="btn btn--full" href="#kontakt">Starten</a>
           </div>
@@ -196,9 +194,9 @@
             <h3>Dashboard Sprint</h3>
             <p class="price__number">€ 2.490</p>
             <ul>
-              <li>1 Kern‑Dashboard inkl. KPIs</li>
+              <li>1 Kern-Dashboard inkl. KPIs</li>
               <li>ETL in Power Query</li>
-              <li>Design‑System & Guidelines</li>
+              <li>Design-System & Guidelines</li>
             </ul>
             <a class="btn btn--full" href="#kontakt">Buchen</a>
           </div>
@@ -207,7 +205,7 @@
             <p class="price__number">ab € 690</p>
             <ul>
               <li>Fixe Beratungsstunden/Monat</li>
-              <li>Code‑Reviews & Sparring</li>
+              <li>Code-Reviews & Sparring</li>
               <li>Priorisierte Antworten</li>
             </ul>
             <a class="btn btn--full" href="#kontakt">Anfragen</a>
@@ -228,16 +226,16 @@
               <p><a href="https://wa.me/000000000000">WhatsApp</a> · <a href="https://www.linkedin.com/">LinkedIn</a></p>
             </div>
             <div class="contact__card">
-              <h3>PDF One‑Pager</h3>
+              <h3>PDF One-Pager</h3>
               <p>Lade eine kompakte Übersicht meiner Leistungen als PDF herunter.</p>
-              <button class="btn" id="downloadOnePager">One‑Pager herunterladen</button>
+              <button class="btn" id="downloadOnePager">One-Pager herunterladen</button>
             </div>
           </div>
           <form class="form" id="contactForm">
             <label>Dein Name<input required name="name" placeholder="Vor- und Nachname"></label>
             <label>Firma (optional)<input name="company" placeholder="Firma"></label>
-            <label>E‑Mail<input required name="email" type="email" placeholder="dein@unternehmen.com"></label>
-            <label>Worum geht's?<textarea required name="message" rows="4" placeholder="Kurz deinen Use‑Case schildern…"></textarea></label>
+            <label>E-Mail<input required name="email" type="email" placeholder="dein@unternehmen.com"></label>
+            <label>Worum geht's?<textarea required name="message" rows="4" placeholder="Kurz deinen Use-Case schildern…"></textarea></label>
             <div class="form__row">
               <label class="checkbox"><input type="checkbox" required> Ich stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</label>
             </div>
